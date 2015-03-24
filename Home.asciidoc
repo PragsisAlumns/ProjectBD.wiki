@@ -1,1 +1,4 @@
 Welcome to the ProjectBD wiki!
+This project is the final exersice for the Big Data Course by Pragsis.
+
+The idea is to work with the data of a mysql data base used in piwik tool. That RDB is described in https://developer.piwik.org/guides/persistence-and-the-mysql-backend.  
